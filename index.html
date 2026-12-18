@@ -6,7 +6,7 @@
   <title>Azul Nails Studio — Belleza en tus manos | La Línea de la Concepción</title>
   <meta
     name="description"
-    content="Pedí tu turno en Azul Nails Studio (@nailsazul2026). Semipermanente cuidando tu uña natural, acrílico y nail art en Peluquería Aquario, La Línea de la Concepción. Pago por Bizum o en el estudio."
+    content="Pedí tu turno en Azul Nails Studio (@nailsazul2026). Semipermanente cuidando tu uña natural, acrílico y nail art en Peluquería Aquario, La Línea de la Concepción."
   >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,8 +28,8 @@
           src="assets/images/azul-logo.png"
           alt=""
           class="brand-logo"
-          width="44"
-          height="44"
+          width="40"
+          height="40"
         >
         <span class="brand-text">
           <span class="brand-script">Azul</span>
@@ -38,11 +38,11 @@
       </a>
 
       <nav class="main-nav" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a>
+        <a href="#servicios">Tarifas</a>
         <a href="#trabajos">Trabajos</a>
-        <a href="#transformaciones">Antes &amp; Después</a>
+        <a href="#reservar">Turnos</a>
         <a href="#experiencias">Experiencias</a>
-        <a href="#estudio">El Estudio</a>
+        <a href="#estudio">Ubicación</a>
       </nav>
 
       <div class="header-actions">
@@ -50,7 +50,7 @@
           type="button"
           class="btn btn-ghost btn-sm"
           id="btn-open-bookings"
-          aria-label="Ver mis solicitudes de cita"
+          aria-label="Ver mis citas"
         >
           <span>Mis citas</span>
           <span class="badge-count" id="bookings-count" hidden>0</span>
@@ -72,12 +72,11 @@
     </div>
 
     <nav class="mobile-nav" id="mobile-nav" aria-label="Menú móvil" hidden>
-      <a href="#servicios">Servicios y tarifas</a>
-      <a href="#trabajos">Galería de trabajos</a>
-      <a href="#transformaciones">Antes &amp; Después</a>
+      <a href="#servicios">Tarifas</a>
+      <a href="#trabajos">Trabajos y Antes / Después</a>
+      <a href="#reservar">Pedir turno</a>
       <a href="#experiencias">Experiencias</a>
-      <a href="#estudio">El Estudio y ubicación</a>
-      <a href="#reservar" class="btn btn-primary">Pedir turno ahora</a>
+      <a href="#estudio">Sobre Azul y ubicación</a>
     </nav>
   </header>
 
@@ -86,10 +85,7 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow-pill">
-            <span class="dot" aria-hidden="true"></span>
-            La Línea de la Concepción · Calle Cervantes
-          </div>
+          <p class="eyebrow-text">La Línea de la Concepción · Peluquería Aquario</p>
 
           <h1 class="hero-title">
             <span class="script-accent">Belleza</span>
@@ -97,91 +93,48 @@
           </h1>
 
           <p class="hero-lead">
-            <strong>Azul Nails Studio</strong> por <strong>@azul.echeverri</strong>.
-            Esmaltado semipermanente cuidando tu uña natural, esculpidas en acrílico
-            y nail art delicado. Elegí tu servicio, tu horario preferido y confirmá
-            directo por WhatsApp con pago por Bizum o en el estudio.
+            Semipermanente cuidando tu uña natural, esculpidas en acrílico y nail art delicado
+            por <strong>@azul.echeverri</strong>.
           </p>
 
           <div class="hero-cta">
-            <a href="#reservar" class="btn btn-primary btn-lg">Pedir mi turno</a>
-            <a href="#servicios" class="btn btn-outline btn-lg">Ver servicios y precios</a>
+            <a href="#reservar" class="btn btn-primary btn-lg">Pedir turno</a>
+            <a href="#servicios" class="btn btn-outline btn-lg">Ver tarifas</a>
           </div>
 
-          <dl class="hero-stats" aria-label="Datos destacados del estudio">
-            <div class="stat-item">
-              <dt>Promo Iniciación</dt>
-              <dd>Desde 10 €</dd>
-            </div>
-            <div class="stat-item">
-              <dt>Experiencias</dt>
-              <dd><span id="hero-rating">5.0</span> ★ (<span id="hero-review-count">4</span>)</dd>
-            </div>
-            <div class="stat-item">
-              <dt>Pago fácil</dt>
-              <dd>Bizum · Estudio</dd>
-            </div>
-          </dl>
+          <p class="hero-meta-line">
+            Promo iniciación desde <strong>10 €</strong>
+            <span aria-hidden="true">·</span>
+            Bizum o en estudio
+            <span aria-hidden="true">·</span>
+            <strong id="hero-rating">5.0</strong> ★ (<span id="hero-review-count">4</span>)
+          </p>
         </div>
 
         <div class="hero-visual">
-          <figure class="hero-frame">
+          <div class="hero-frame">
             <img
               src="assets/images/hero-nails.jpg"
               alt="Manicura semipermanente blush-pink perlada con francesa con micro brillo de Azul Nails Studio"
               fetchpriority="high"
             >
-            <figcaption class="hero-floating-card">
-              <div class="floating-badge">Citas abiertas · Diciembre</div>
-              <div class="floating-title">Peluquería &amp; Estética Aquario</div>
-              <div class="floating-meta">Lun a Sáb · 10:00 a 20:00 h (cita previa)</div>
-              <a href="#reservar" class="floating-link">Pedir cita →</a>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== VALUE STRIP ==================== -->
-    <section class="pillars-strip" aria-label="Valores de Azul Nails Studio">
-      <div class="container pillars-grid">
-        <div class="pillar">
-          <span class="pillar-icon" aria-hidden="true">✦</span>
-          <div>
-            <h2>Cuidado de tu uña natural</h2>
-            <p>Preparación respetuosa y materiales seleccionados sin maltratar la lámina.</p>
-          </div>
-        </div>
-        <div class="pillar">
-          <span class="pillar-icon" aria-hidden="true">❖</span>
-          <div>
-            <h2>Reserva en 1 minuto sin vueltas</h2>
-            <p>Elegís servicio, día y horario, y te queda listo el WhatsApp para confirmar con Azul.</p>
-          </div>
-        </div>
-        <div class="pillar">
-          <span class="pillar-icon" aria-hidden="true">✧</span>
-          <div>
-            <h2>Bizum sin comisiones o en estudio</h2>
-            <p>Aboná en persona al terminar tu cita o asegurá tu lugar con una seña por Bizum.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== SERVICIOS ==================== -->
+    <!-- ==================== TARIFAS (MENÚ BOUTIQUE) ==================== -->
     <section class="section" id="servicios">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Qué hacemos</span>
-          <h2 class="section-title">Servicios &amp; Tarifas</h2>
+      <div class="container container-narrow">
+        <div class="section-header section-header-center">
+          <span class="section-kicker">Carta de servicios</span>
+          <h2 class="section-title">Tarifas</h2>
           <p class="section-desc">
-            Desde nuestra promo iniciación para que conozcas el estudio hasta sets completos
-            de acrílico y nail art festivo. Tocá cualquier servicio para pedir turno al instante.
+            Todos los turnos incluyen limado, cuidado suave de cutículas e hidratación final.
           </p>
         </div>
 
-        <div class="filter-bar" role="tablist" aria-label="Filtrar servicios por categoría" id="service-filters">
+        <div class="filter-bar filter-bar-center" role="tablist" aria-label="Filtrar tarifas" id="service-filters">
           <button type="button" class="filter-chip is-active" role="tab" aria-selected="true" data-filter="all">
             Todos
           </button>
@@ -192,135 +145,100 @@
             Acrílico
           </button>
           <button type="button" class="filter-chip" role="tab" aria-selected="false" data-filter="extras">
-            Retirado &amp; Cuidado
+            Retirado
           </button>
         </div>
 
-        <div class="services-grid" id="services-grid"></div>
+        <div class="price-menu" id="services-grid"></div>
 
-        <div class="extras-banner">
-          <div class="extras-banner-head">
-            <h3>Detalles &amp; Extras opcionales</h3>
-            <p>Podés sumarlos en el paso 1 de tu reserva para personalizar tu turno.</p>
-          </div>
+        <div class="extras-inline">
+          <span class="extras-inline-label">Extras opcionales:</span>
           <ul class="extras-pills" id="extras-preview-list"></ul>
         </div>
       </div>
     </section>
 
-    <!-- ==================== GALERÍA DE TRABAJOS ==================== -->
+    <!-- ==================== TRABAJOS + ANTES & DESPUÉS ==================== -->
     <section class="section section-tinted" id="trabajos">
       <div class="container">
         <div class="section-header section-header-row">
           <div>
             <span class="section-kicker">Portfolio · @nailsazul2026</span>
-            <h2 class="section-title">Algunos de mis trabajitos</h2>
-            <p class="section-desc">
-              Francesas con brillito, tonos borgoña con pedrería, acrílicas nude y diseños
-              de temporada. Tocá cualquier foto para ver el detalle y pedir ese estilo.
-            </p>
+            <h2 class="section-title">Algunos trabajos</h2>
           </div>
           <a
             href="https://www.instagram.com/nailsazul2026/"
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn-outline"
+            class="text-link"
           >
-            Seguir en Instagram ↗
+            Ver más en Instagram ↗
           </a>
         </div>
 
-        <div class="filter-bar" role="tablist" aria-label="Filtrar galería de trabajos" id="gallery-filters">
-          <button type="button" class="filter-chip is-active" role="tab" aria-selected="true" data-gallery="all">
-            Todos los trabajos
-          </button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-gallery="semipermanente">
-            Semipermanente
-          </button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-gallery="acrilico">
-            Acrílico
-          </button>
-          <button type="button" class="filter-chip" role="tab" aria-selected="false" data-gallery="francesa">
-            Francesa &amp; Brillos
-          </button>
-        </div>
-
         <div class="gallery-grid" id="gallery-grid"></div>
-      </div>
-    </section>
 
-    <!-- ==================== ANTES Y DESPUÉS INTERACTIVO ==================== -->
-    <section class="section" id="transformaciones">
-      <div class="container before-after-layout">
-        <div class="before-after-copy">
-          <span class="section-kicker">Así llegó · Así se fue</span>
-          <h2 class="section-title">El detalle se nota en el antes y después</h2>
-          <p class="section-desc">
-            Uno de los momentos favoritos en el estudio es ver la transformación real de cada mano.
-            Deslizá el comparador para ver cómo trabajamos la cutícula, la estructura y el brillo
-            sin sacrificar la salud de tu uña natural.
-          </p>
-          <ul class="check-list">
-            <li>Preparación delicada de cutículas y limado armónico</li>
-            <li>Base niveladora que protege y fortalece la uña natural</li>
-            <li>Acabado espejo con francesa fina y micro-destellos</li>
-          </ul>
-          <a href="#reservar" class="btn btn-primary">Quiero mi transformación</a>
-        </div>
+        <!-- Compact Before & After -->
+        <div class="ba-band" id="transformaciones">
+          <div class="ba-copy">
+            <span class="section-kicker">Así llegó · Así se fue</span>
+            <h3 class="ba-title">Cuidado real de tu uña natural</h3>
+            <p class="section-desc">
+              Deslizá para ver la diferencia en cutículas, forma y brillo sin maltratar la lámina.
+            </p>
+            <a href="#reservar" class="text-link">Pedir este estilo →</a>
+          </div>
 
-        <div class="ba-widget">
-          <div class="ba-container" id="ba-container" style="--ba-pos: 52%;">
-            <img
-              class="ba-img ba-after"
-              src="assets/images/after-nails.jpg"
-              alt="Después: manos con manicura semipermanente francesa brillante y cutículas hidratadas"
-              loading="lazy"
-            >
-            <div class="ba-before-wrap">
+          <div class="ba-widget">
+            <div class="ba-container" id="ba-container" style="--ba-pos: 52%;">
               <img
-                class="ba-img ba-before"
-                src="assets/images/before-nails.jpg"
-                alt="Antes: uñas naturales sin esmaltar antes de la manicura"
+                class="ba-img ba-after"
+                src="assets/images/after-nails.jpg"
+                alt="Después: manos con manicura semipermanente francesa brillante y cutículas hidratadas"
                 loading="lazy"
               >
+              <div class="ba-before-wrap">
+                <img
+                  class="ba-img ba-before"
+                  src="assets/images/before-nails.jpg"
+                  alt="Antes: uñas naturales sin esmaltar antes de la manicura"
+                  loading="lazy"
+                >
+              </div>
+              <span class="ba-tag ba-tag-before">Antes</span>
+              <span class="ba-tag ba-tag-after">Después</span>
+              <div class="ba-divider" aria-hidden="true">
+                <span class="ba-handle">⇆</span>
+              </div>
+              <label for="ba-slider" class="visually-hidden">
+                Comparar foto de antes y después de la manicura
+              </label>
+              <input
+                type="range"
+                id="ba-slider"
+                class="ba-range"
+                min="5"
+                max="95"
+                value="52"
+                aria-label="Deslizar para comparar el antes y el después"
+              >
             </div>
-            <span class="ba-tag ba-tag-before">Así llegó</span>
-            <span class="ba-tag ba-tag-after">Así se fue</span>
-            <div class="ba-divider" aria-hidden="true">
-              <span class="ba-handle">⇆</span>
-            </div>
-            <label for="ba-slider" class="visually-hidden">
-              Comparar foto de antes y después de la manicura
-            </label>
-            <input
-              type="range"
-              id="ba-slider"
-              class="ba-range"
-              min="5"
-              max="95"
-              value="52"
-              aria-label="Deslizar para comparar el antes y el después"
-            >
           </div>
-          <p class="ba-caption">Deslizá hacia los lados (o usá las flechas del teclado) para comparar.</p>
         </div>
       </div>
     </section>
 
-    <!-- ==================== RESERVA DE TURNO (3 PASOS REALES) ==================== -->
+    <!-- ==================== RESERVA DE TURNO (3 PASOS) ==================== -->
     <section class="section section-booking" id="reservar">
       <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Turnos rápidos · Sin comisiones</span>
-          <h2 class="section-title">Pedí tu turno en 3 pasos</h2>
+        <div class="section-header section-header-center">
+          <span class="section-kicker">Turnos</span>
+          <h2 class="section-title">Pedí tu turno</h2>
           <p class="section-desc">
-            Elegí qué te querés hacer, el día y horario que te venga mejor y si preferís
-            <strong>pagar en el estudio</strong> o dejar una <strong>seña por Bizum (5 €)</strong>.
-            Al confirmar se arma tu mensaje de WhatsApp listo para enviar a Azul.
+            Elegí servicio, horario y forma de pago (en el estudio o Bizum). Se arma tu mensaje listo para confirmar por WhatsApp.
           </p>
         </div>
 
-        <!-- Stepper indicator (3 clean steps) -->
         <ol class="booking-stepper booking-stepper-3" aria-label="Pasos de la reserva" id="booking-stepper">
           <li class="step-pill is-active" data-step="1">
             <span class="step-num">1</span>
@@ -337,19 +255,17 @@
         </ol>
 
         <div class="booking-layout">
-          <!-- Main multi-step panel -->
           <div class="booking-card" id="booking-flow-card">
-            <!-- STEP 1: SERVICE & EXTRAS -->
+            <!-- STEP 1 -->
             <div class="booking-step is-visible" data-step-panel="1">
               <div class="step-head">
-                <h3>1. Elegí tu servicio principal</h3>
-                <p>Todos los servicios incluyen preparación cuidada de cutículas e hidratación final.</p>
+                <h3>1. Elegí tu servicio</h3>
               </div>
 
               <div class="selectable-services" id="booking-services-list" role="radiogroup" aria-label="Elegir servicio principal"></div>
 
               <div class="extras-section">
-                <h4>¿Querés sumar algún extra? <span class="muted">(Opcional)</span></h4>
+                <h4>Sumar extras <span class="muted">(opcional)</span></h4>
                 <div class="extras-grid" id="booking-extras-list"></div>
               </div>
 
@@ -361,11 +277,11 @@
               </div>
             </div>
 
-            <!-- STEP 2: DATE & TIME -->
+            <!-- STEP 2 -->
             <div class="booking-step" data-step-panel="2" hidden>
               <div class="step-head">
-                <h3>2. Elegí tu día y horario preferido</h3>
-                <p>Atendemos de lunes a sábado en Peluquería &amp; Estética Aquario. Azul te confirma al toque por WhatsApp.</p>
+                <h3>2. Elegí día y horario</h3>
+                <p>Lunes a sábado en Peluquería Aquario. Azul confirma la disponibilidad por WhatsApp.</p>
               </div>
 
               <div class="calendar-time-grid">
@@ -379,20 +295,12 @@
                     <span>Lu</span><span>Ma</span><span>Mi</span><span>Ju</span><span>Vi</span><span>Sá</span><span>Do</span>
                   </div>
                   <div class="calendar-days" id="calendar-days" role="grid" aria-label="Días disponibles"></div>
-                  <div class="calendar-legend">
-                    <span><i class="legend-dot available"></i> Abierto</span>
-                    <span><i class="legend-dot selected"></i> Elegido</span>
-                    <span><i class="legend-dot closed"></i> Cerrado</span>
-                  </div>
                 </div>
 
                 <div class="slots-box">
-                  <h4 id="slots-date-heading">Horarios orientativos</h4>
-                  <p class="slots-sub" id="slots-subtitle">Elegí la franja horaria que mejor te quede.</p>
+                  <h4 id="slots-date-heading">Horarios</h4>
+                  <p class="slots-sub" id="slots-subtitle">Elegí una franja horaria.</p>
                   <div class="slots-grid" id="time-slots-grid" role="radiogroup" aria-label="Horarios orientativos"></div>
-                  <p class="slots-note">
-                    ¿Necesitás otro horario especial? Podés aclararlo en el siguiente paso.
-                  </p>
                 </div>
               </div>
 
@@ -404,11 +312,10 @@
               </div>
             </div>
 
-            <!-- STEP 3: CLIENT DETAILS + REAL PAYMENT CHOICE -->
+            <!-- STEP 3 -->
             <div class="booking-step" data-step-panel="3" hidden>
               <div class="step-head">
-                <h3>3. Tus datos y cómo querés pagar</h3>
-                <p>Sin registro ni formularios largos. Elegí cómo abonás y enviá tu solicitud por WhatsApp.</p>
+                <h3>3. Tus datos y pago</h3>
               </div>
 
               <form id="booking-confirm-form" novalidate>
@@ -432,7 +339,7 @@
                   </div>
 
                   <div class="field">
-                    <label for="client-phone">Tu WhatsApp / Teléfono</label>
+                    <label for="client-phone">Tu WhatsApp</label>
                     <input
                       type="tel"
                       id="client-phone"
@@ -462,39 +369,35 @@
                   </div>
 
                   <div class="field">
-                    <label for="client-shape">Largo / forma preferida <span class="muted">(opcional)</span></label>
+                    <label for="client-shape">Largo / forma <span class="muted">(opcional)</span></label>
                     <select id="client-shape" name="shape">
-                      <option value="A definir con Azul en el estudio">A definir con Azul en el estudio</option>
-                      <option value="Natural corta / cuadrada suave">Natural corta / cuadrada suave</option>
-                      <option value="Almendra natural (S/M)">Almendra natural (S/M)</option>
+                      <option value="A definir con Azul en el estudio">A definir en el estudio</option>
+                      <option value="Natural corta / cuadrada suave">Natural corta / cuadrada</option>
+                      <option value="Almendra natural (S/M)">Almendra (S/M)</option>
                       <option value="Cuadrada / Bailarina (M)">Cuadrada / Bailarina (M)</option>
                     </select>
                   </div>
 
                   <div class="field field-full">
-                    <label for="client-notes">Idea de diseño o aclaraciones <span class="muted">(opcional)</span></label>
+                    <label for="client-notes">Idea de diseño <span class="muted">(opcional)</span></label>
                     <textarea
                       id="client-notes"
                       name="notes"
                       rows="2"
                       enterkeyhint="done"
-                      placeholder="Ej. Francesa con brillito, borgoña con 2 cristales o disponibilidad flexible de tarde..."
+                      placeholder="Ej. Francesa con brillito, borgoña con 2 cristales..."
                     ></textarea>
                   </div>
                 </div>
 
-                <!-- Real payment options for Spain (Zero fees, instant) -->
                 <fieldset class="pay-mode-group pay-mode-group-spaced">
-                  <legend class="fieldset-legend">¿Cómo preferís abonar?</legend>
+                  <legend class="fieldset-legend">Forma de pago</legend>
                   <div class="pay-mode-options pay-mode-options-3">
                     <label class="pay-mode-card is-selected">
                       <input type="radio" name="pay-choice" value="studio" checked>
                       <div class="pay-mode-body">
-                        <div class="pay-mode-top">
-                          <strong>En el estudio</strong>
-                          <span class="pill-rec">Más elegido</span>
-                        </div>
-                        <span class="pay-mode-desc">Pagás en efectivo o Bizum al terminar tus uñas.</span>
+                        <strong>En el estudio</strong>
+                        <span class="pay-mode-desc">Efectivo o Bizum al terminar.</span>
                         <span class="pay-mode-amount" id="studio-amount-label">10 € en tu cita</span>
                       </div>
                     </label>
@@ -502,10 +405,8 @@
                     <label class="pay-mode-card">
                       <input type="radio" name="pay-choice" value="bizum-deposit">
                       <div class="pay-mode-body">
-                        <div class="pay-mode-top">
-                          <strong>Seña por Bizum</strong>
-                        </div>
-                        <span class="pay-mode-desc">Enviás 5 € por Bizum y el resto lo abonás el día del turno.</span>
+                        <strong>Seña Bizum</strong>
+                        <span class="pay-mode-desc">5 € ahora y resto en estudio.</span>
                         <span class="pay-mode-amount" id="deposit-amount-label">5 € por Bizum</span>
                       </div>
                     </label>
@@ -513,31 +414,20 @@
                     <label class="pay-mode-card">
                       <input type="radio" name="pay-choice" value="bizum-full">
                       <div class="pay-mode-body">
-                        <div class="pay-mode-top">
-                          <strong>Total por Bizum</strong>
-                        </div>
-                        <span class="pay-mode-desc">Dejás todo abonado antes de venir, sin comisiones.</span>
+                        <strong>Total Bizum</strong>
+                        <span class="pay-mode-desc">Todo abonado sin comisiones.</span>
                         <span class="pay-mode-amount" id="full-amount-label">10 € por Bizum</span>
                       </div>
                     </label>
                   </div>
                 </fieldset>
 
-                <!-- Bizum guide (shown automatically when Bizum option is selected) -->
                 <div class="bizum-box" id="bizum-instructions" hidden>
-                  <div class="bizum-header">
-                    <strong>Datos reales para tu Bizum</strong>
-                    <span class="bizum-tag">Sin comisiones · Instantáneo</span>
-                  </div>
-                  <p>
-                    Hacé el Bizum desde la app de tu banco cuando Azul te confirme el horario (o ahora mismo)
-                    y mandá la captura por WhatsApp:
-                  </p>
                   <div class="bizum-copy-row">
                     <div>
-                      <span class="muted">Teléfono Bizum · Azul Nails Studio</span>
+                      <span class="muted">Bizum · Azul Nails Studio</span>
                       <strong>622 652 816</strong>
-                      <span class="bizum-concept" id="bizum-concept-preview">Importe: 5 € · Concepto: Seña Azul Nails</span>
+                      <span class="bizum-concept" id="bizum-concept-preview">Importe: 5 € · Concepto: Seña</span>
                     </div>
                     <button type="button" class="btn btn-outline btn-sm" id="btn-copy-bizum">
                       Copiar número
@@ -547,22 +437,21 @@
 
                 <div class="step-footer">
                   <button type="button" class="btn btn-ghost" data-go-step="2">← Cambiar horario</button>
-                  <button type="submit" class="btn btn-primary btn-lg" id="btn-submit-booking">
-                    Confirmar y enviar por WhatsApp →
+                  <button type="submit" class="btn btn-primary" id="btn-submit-booking">
+                    Enviar turno por WhatsApp →
                   </button>
                 </div>
               </form>
             </div>
 
-            <!-- STEP 4: CONFIRMATION RECEIPT -->
+            <!-- STEP 4: CONFIRMATION -->
             <div class="booking-step" data-step-panel="4" hidden>
               <div class="confirmation-view" id="confirmation-view">
                 <div class="confirm-icon" aria-hidden="true">✓</div>
-                <span class="section-kicker">¡Solicitud lista!</span>
-                <h3>Último paso: enviá tu turno a Azul</h3>
+                <span class="section-kicker">Solicitud lista</span>
+                <h3>Enviá tu turno a Azul</h3>
                 <p class="confirm-sub">
-                  Guardamos tu resumen en <strong>Mis citas</strong>. Tocá el botón de WhatsApp
-                  para enviarle el mensaje ya armado a Azul y dejar tu horario confirmado.
+                  Tocá el botón de WhatsApp para mandar el mensaje ya armado y confirmar tu horario.
                 </p>
 
                 <div class="receipt-box" id="receipt-details"></div>
@@ -572,19 +461,19 @@
                     href="#"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="btn btn-primary btn-lg"
+                    class="btn btn-primary"
                     id="btn-confirm-whatsapp"
                   >
-                    Enviar turno por WhatsApp ↗
+                    Abrir WhatsApp ↗
                   </a>
-                  <button type="button" class="btn btn-outline" id="btn-copy-message">
+                  <button type="button" class="btn btn-outline btn-sm" id="btn-copy-message">
                     Copiar mensaje
                   </button>
-                  <button type="button" class="btn btn-outline" id="btn-download-ics">
-                    Guardar en calendario (.ics)
+                  <button type="button" class="btn btn-outline btn-sm" id="btn-download-ics">
+                    Calendario (.ics)
                   </button>
-                  <button type="button" class="btn btn-ghost" id="btn-new-booking">
-                    Pedir otro turno
+                  <button type="button" class="btn btn-ghost btn-sm" id="btn-new-booking">
+                    Otro turno
                   </button>
                 </div>
               </div>
@@ -598,13 +487,13 @@
                 src="assets/images/azul-logo.png"
                 alt=""
                 class="summary-logo"
-                width="42"
-                height="42"
+                width="38"
+                height="38"
                 loading="lazy"
               >
               <div>
-                <span class="summary-brand">Azul Nails Studio</span>
-                <h3>Resumen de tu cita</h3>
+                <span class="summary-brand">Tu cita</span>
+                <h3>Resumen</h3>
               </div>
             </div>
 
@@ -622,16 +511,12 @@
                 <dd id="sum-duration">50 min</dd>
               </div>
               <div class="summary-row">
-                <dt>Día elegido</dt>
+                <dt>Día</dt>
                 <dd id="sum-date">Por elegir</dd>
               </div>
               <div class="summary-row">
-                <dt>Horario</dt>
+                <dt>Hora</dt>
                 <dd id="sum-time">Por elegir</dd>
-              </div>
-              <div class="summary-row">
-                <dt>Ubicación</dt>
-                <dd>Calle Cervantes · Aquario</dd>
               </div>
             </dl>
 
@@ -641,51 +526,31 @@
                 <strong id="sum-total">10 €</strong>
               </div>
               <div class="total-line accent">
-                <span id="sum-pay-now-label">Pago en el estudio</span>
+                <span id="sum-pay-now-label">Abonás en el estudio</span>
                 <strong id="sum-pay-now">10 €</strong>
               </div>
               <div class="total-line muted" id="sum-balance-row" hidden>
-                <span>Resto en el estudio</span>
+                <span>Resto en estudio</span>
                 <span id="sum-balance">5 €</span>
               </div>
-            </div>
-
-            <div class="summary-policy">
-              <p>
-                <strong>Trato directo con Azul:</strong> confirmás sin intermediarios ni comisiones.
-                Si necesitás cambiar el horario, avisá con 12 h al <strong>622 652 816</strong>.
-              </p>
             </div>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- ==================== EXPERIENCIAS Y RESEÑAS ==================== -->
+    <!-- ==================== EXPERIENCIAS ==================== -->
     <section class="section section-tinted" id="experiencias">
       <div class="container">
         <div class="section-header section-header-row">
           <div>
-            <span class="section-kicker">Clientas reales · La Línea</span>
-            <h2 class="section-title">Experiencias en el estudio</h2>
-            <p class="section-desc">
-              Cada turno es un rato para desconectar y salir con las manos divinas.
-              Mirá lo que cuentan quienes ya pasaron por Azul Nails Studio.
-            </p>
+            <span class="section-kicker">Reseñas · <span id="avg-rating">5.0</span> ★ (<span id="total-reviews-count">4</span>)</span>
+            <h2 class="section-title">Experiencias</h2>
           </div>
 
-          <div class="reviews-cta-box">
-            <div class="rating-pill">
-              <span class="rating-big" id="avg-rating">5.0</span>
-              <div>
-                <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
-                <span class="muted"><span id="total-reviews-count">4</span> experiencias compartidas</span>
-              </div>
-            </div>
-            <button type="button" class="btn btn-primary" id="btn-open-review">
-              Dejá tu experiencia
-            </button>
-          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-open-review">
+            Dejá tu experiencia
+          </button>
         </div>
 
         <div class="reviews-grid" id="reviews-grid"></div>
@@ -701,66 +566,44 @@
             alt="Espacio de trabajo de Azul Nails Studio dentro de Peluquería y Estética Aquario"
             loading="lazy"
           >
-          <div class="studio-badge-card">
-            <span class="studio-badge-title">Formación certificada</span>
-            <p>Manicurista en constante aprendizaje, cuidando cada detalle y la salud de tus uñas.</p>
-          </div>
         </div>
 
         <div class="studio-copy">
-          <span class="section-kicker">Sobre mí · @azul.echeverri</span>
-          <h2 class="section-title">Hola, soy Azul ✨</h2>
+          <span class="section-kicker">Sobre Azul · @azul.echeverri</span>
+          <h2 class="section-title">Un rincón cuidado en La Línea</h2>
           <p class="studio-story">
-            Empecé <strong>Azul Nails Studio</strong> con muchísima ilusión después de estudiar y
-            prepararme para ofrecer un espacio donde te sientas cómoda, escuchada y mimada.
-            Creo en la belleza prolija que respeta siempre la salud de tu uña natural.
-          </p>
-          <p class="studio-story">
-            Te espero en mi rincón dentro de <strong>Peluquería &amp; Estética Aquario</strong>
-            (en colaboración con <strong>@aqpeluqueria</strong>), en pleno centro de
-            La Línea de la Concepción.
+            Trabajo con formación certificada, dedicación y calma en cada set, respetando siempre
+            la salud de tu uña natural. Te espero dentro de <strong>Peluquería &amp; Estética Aquario</strong>.
           </p>
 
           <dl class="studio-info-list">
             <div>
               <dt>Dirección</dt>
-              <dd>Calle Cervantes — Peluquería &amp; Estética Aquario, La Línea de la Concepción (Cádiz)</dd>
-            </div>
-            <div>
-              <dt>Citas, WhatsApp &amp; Bizum</dt>
-              <dd>
-                <a href="https://wa.me/34622652816" target="_blank" rel="noopener noreferrer">
-                  +34 622 652 816
-                </a>
-              </dd>
+              <dd>Calle Cervantes — Peluquería Aquario, La Línea de la Concepción</dd>
             </div>
             <div>
               <dt>Horario</dt>
               <dd>Lunes a Sábado · 10:00 – 20:00 (con cita previa)</dd>
             </div>
             <div>
-              <dt>Instagram</dt>
+              <dt>Contacto &amp; Bizum</dt>
               <dd>
-                <a href="https://www.instagram.com/nailsazul2026/" target="_blank" rel="noopener noreferrer">
-                  @nailsazul2026
-                </a>
-                ·
-                <a href="https://www.instagram.com/azul.echeverri/" target="_blank" rel="noopener noreferrer">
-                  @azul.echeverri
-                </a>
+                <a href="https://wa.me/34622652816" target="_blank" rel="noopener noreferrer">+34 622 652 816</a>
+                <span aria-hidden="true"> · </span>
+                <a href="https://www.instagram.com/nailsazul2026/" target="_blank" rel="noopener noreferrer">@nailsazul2026</a>
               </dd>
             </div>
           </dl>
 
           <div class="studio-actions">
-            <a href="#reservar" class="btn btn-primary">Pedir mi cita</a>
+            <a href="#reservar" class="btn btn-primary btn-sm">Pedir turno</a>
             <a
               href="https://www.google.com/maps/search/?api=1&query=Calle+Cervantes+Peluqueria+Aquario+La+Linea+de+la+Concepcion"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn btn-outline"
+              class="btn btn-outline btn-sm"
             >
-              Cómo llegar (Mapa) ↗
+              Ver en Google Maps ↗
             </a>
           </div>
         </div>
@@ -777,8 +620,8 @@
             src="assets/images/azul-logo.png"
             alt="Logo Azul Nails Studio"
             class="footer-logo"
-            width="52"
-            height="52"
+            width="46"
+            height="46"
             loading="lazy"
           >
           <div>
@@ -786,20 +629,19 @@
             <span class="brand-sub">Nails Studio · Belleza en tus manos</span>
           </div>
         </div>
-        <p>Calle Cervantes · Peluquería &amp; Estética Aquario · La Línea de la Concepción</p>
       </div>
 
       <div class="footer-links">
-        <a href="#servicios">Servicios</a>
+        <a href="#servicios">Tarifas</a>
         <a href="#trabajos">Trabajos</a>
-        <a href="#reservar">Pedir turno</a>
-        <a href="#experiencias">Experiencias</a>
+        <a href="#reservar">Turnos</a>
         <a href="https://www.instagram.com/nailsazul2026/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://wa.me/34622652816" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </div>
+
     <div class="container footer-bottom">
-      <p>© 2026 Azul Nails Studio (@nailsazul2026) · By @azul.echeverri</p>
+      <p>© 2026 Azul Nails Studio · Calle Cervantes, La Línea de la Concepción</p>
       <a
         href="https://katrix.com.ar"
         target="_blank"
@@ -821,19 +663,7 @@
     </div>
   </footer>
 
-  <!-- Floating quick WhatsApp pill -->
-  <a
-    href="https://wa.me/34622652816?text=%C2%A1Hola%20Azul!%20Vi%20tu%20web%20de%20Azul%20Nails%20Studio%20y%20quer%C3%ADa%20consultarte%20por%20un%20turno%20%E2%9C%A8"
-    target="_blank"
-    rel="noopener noreferrer"
-    class="whatsapp-fab"
-    aria-label="Escribir a Azul Nails Studio por WhatsApp"
-  >
-    <span class="whatsapp-fab-dot" aria-hidden="true"></span>
-    <span>WhatsApp · 622 652 816</span>
-  </a>
-
-  <!-- ==================== MODAL: LIGHTBOX DE GALERÍA ==================== -->
+  <!-- ==================== MODAL: LIGHTBOX ==================== -->
   <dialog id="lightbox-dialog" class="modal modal-lightbox" closedby="any" aria-labelledby="lightbox-title">
     <div class="modal-surface lightbox-surface">
       <button type="button" class="modal-close" id="btn-close-lightbox" aria-label="Cerrar vista previa">✕</button>
@@ -848,7 +678,7 @@
           <p class="lightbox-desc" id="lightbox-desc"></p>
           <div class="lightbox-price" id="lightbox-price"></div>
           <button type="button" class="btn btn-primary" id="btn-lightbox-book">
-            Quiero este estilo — Pedir turno →
+            Pedir este estilo →
           </button>
         </div>
       </div>
@@ -859,7 +689,7 @@
   <dialog id="review-dialog" class="modal" closedby="any" aria-labelledby="review-dialog-title">
     <div class="modal-surface">
       <div class="modal-header">
-        <h1 id="review-dialog-title" class="modal-title">Contanos tu experiencia ✨</h1>
+        <h1 id="review-dialog-title" class="modal-title">Contanos tu experiencia</h1>
         <button type="button" class="modal-close" id="btn-close-review" aria-label="Cerrar formulario">✕</button>
       </div>
 
@@ -889,7 +719,7 @@
           </div>
 
           <div class="field">
-            <label for="rev-service">Servicio que te hiciste</label>
+            <label for="rev-service">Servicio</label>
             <select id="rev-service" name="rev-service">
               <option value="Semipermanente">Semipermanente</option>
               <option value="Francesa con brillito">Francesa con brillito</option>
@@ -918,18 +748,18 @@
               rows="3"
               required
               minlength="10"
-              placeholder="Contá cómo te sentiste, qué diseño elegiste y cómo te quedaron las uñas..."
+              placeholder="Contá cómo te sentiste y cómo quedaron tus uñas..."
               data-error="rev-comment-error"
             ></textarea>
             <div id="rev-comment-error" class="error-msg">
-              <span role="img" aria-label="Error">⚠</span> Escribí al menos 10 caracteres contando tu experiencia.
+              <span role="img" aria-label="Error">⚠</span> Escribí al menos 10 caracteres.
             </div>
           </div>
         </div>
 
         <div class="modal-actions">
           <button type="button" class="btn btn-ghost" id="btn-cancel-review">Cancelar</button>
-          <button type="submit" class="btn btn-primary">Publicar experiencia</button>
+          <button type="submit" class="btn btn-primary">Publicar</button>
         </div>
       </form>
     </div>
@@ -946,7 +776,6 @@
     </div>
   </dialog>
 
-  <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="js/data.js" defer></script>

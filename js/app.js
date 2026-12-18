@@ -257,7 +257,7 @@
     });
   };
 
-  // ==================== RENDER: SERVICES ====================
+  // ==================== RENDER: SERVICES (BOUTIQUE MENU) ====================
   const renderServices = (filter = 'all') => {
     const grid = $('#services-grid');
     if (!grid) return;
@@ -270,28 +270,24 @@
     grid.innerHTML = list
       .map(
         (s) => `
-      <article class="service-card">
-        <div class="service-card-media">
-          <img src="${s.image}" alt="${s.name}" loading="lazy">
-          <span class="service-badge">${s.badge}</span>
+      <div class="price-row">
+        <div class="price-row-main">
+          <h3 class="price-row-title">
+            ${s.name}
+            <span class="price-tag">${s.badge}</span>
+          </h3>
+          <p class="price-row-desc">${s.summary}</p>
         </div>
-        <div class="service-card-body">
-          <div class="service-top">
-            <h3>${s.name}</h3>
-            <div class="service-price-box">
-              <span class="service-price">${formatEuro(s.price)}</span>
-              <span class="service-duration">${s.duration} min</span>
-            </div>
+        <div class="price-row-right">
+          <div class="price-amount-wrap">
+            <span class="price-amount">${formatEuro(s.price)}</span>
+            <span class="price-duration">${s.duration} min</span>
           </div>
-          <p class="service-summary">${s.summary}</p>
-          <ul class="service-includes">
-            ${s.includes.map((inc) => `<li>${inc}</li>`).join('')}
-          </ul>
-          <button type="button" class="btn btn-primary" data-book-service="${s.id}">
-            Elegir y pedir turno →
+          <button type="button" class="btn btn-outline btn-sm" data-book-service="${s.id}">
+            Elegir
           </button>
         </div>
-      </article>
+      </div>
     `
       )
       .join('');
@@ -312,24 +308,23 @@
   };
 
   // ==================== RENDER: GALLERY & LIGHTBOX ====================
-  const renderGallery = (filter = 'all') => {
+  const renderGallery = () => {
     const grid = $('#gallery-grid');
     if (!grid) return;
 
-    const items =
-      filter === 'all'
-        ? DATA.portfolio
-        : DATA.portfolio.filter((item) => item.category === filter);
+    // Show the 4 unique nail portfolio shots (avoid duplicating hero/studio photos)
+    const items = DATA.portfolio.slice(0, 4);
 
     grid.innerHTML = items
       .map(
         (item) => `
       <button type="button" class="gallery-card" data-lightbox-id="${item.id}" aria-label="Ver detalle: ${item.title}">
-        <img src="${item.image}" alt="${item.alt}" loading="lazy">
-        <div class="gallery-overlay">
-          <span class="gallery-cat">${item.categoryLabel}</span>
+        <div class="gallery-thumb">
+          <img src="${item.image}" alt="${item.alt}" loading="lazy">
+        </div>
+        <div class="gallery-caption">
           <h3 class="gallery-title">${item.title}</h3>
-          <span class="gallery-meta">${item.clientCredit} · ${item.priceLabel}</span>
+          <span class="gallery-price">${item.priceLabel.split('·')[0].trim()}</span>
         </div>
       </button>
     `
@@ -854,17 +849,13 @@
 
     grid.innerHTML = reviews
       .map((r) => {
-        const initial = r.name.trim().charAt(0).toUpperCase();
         const stars = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
         return `
         <article class="review-card">
           <div class="review-head">
             <div class="review-author">
-              <div class="review-avatar" aria-hidden="true">${initial}</div>
-              <div>
-                <strong>${r.name}</strong>
-                <span>${r.handle || 'Clienta del estudio'}</span>
-              </div>
+              <strong>${r.name}</strong>
+              <span>${r.handle || 'Clienta'}</span>
             </div>
             <div class="stars" aria-label="${r.rating} de 5 estrellas">${stars}</div>
           </div>
